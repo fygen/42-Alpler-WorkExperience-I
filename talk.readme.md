@@ -1,6 +1,6 @@
 ## [00:00 – 00:45] Slide 1: Title & Introduction
 
-"Hello I am Ahmet Fatih Yegen, today I am proud to present outcomes of the professional work experience as an Industrial Software and Automationer at Alpler Agriculture.
+"Hello I am Ahmet Fatih Yegen, today I am proud to present outcomes of professional work experience as an Industrial Software and Automation at Alpler Agriculture.
 
 Over the past months, primary mission was to bridge the gap between physical machinery, Delta PLCs, and industrial robotics to our enterprise management system. Today, lets walk through how we designed custom edge IoT hardware, integrated production cells, and engineering modern software layers to bring our manufacturing floor into the digital era."
 
