@@ -1,0 +1,11 @@
+{
+  version: 2,
+  mediaFileName: '2026-10-14 15-48-08.mkv',
+  cutSegments: [
+    {
+      start: 61.16129180151024,
+      name: '',
+      selected: true,
+    },
+  ],
+}
